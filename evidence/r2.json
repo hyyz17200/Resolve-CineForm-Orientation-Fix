@@ -1,0 +1,189 @@
+{
+  "size": 615467448,
+  "original_sites": 39,
+  "original_downstream_sites": 75,
+  "tail": {
+    "combinations": 1800,
+    "differing_only_in_angle": 72,
+    "identical": 1728
+  },
+  "changed_bytes": 88,
+  "candidate_sites": 89,
+  "downstream_cases": 192,
+  "signed_inputs": [
+    {
+      "signed_input": 0,
+      "metrics": [
+        3840,
+        2160
+      ],
+      "c4_c5": [
+        0,
+        0
+      ],
+      "quarter_turn": 0
+    },
+    {
+      "signed_input": 90,
+      "metrics": [
+        2160,
+        3840
+      ],
+      "c4_c5": [
+        0,
+        1
+      ],
+      "quarter_turn": 1
+    },
+    {
+      "signed_input": 180,
+      "metrics": [
+        3840,
+        2160
+      ],
+      "c4_c5": [
+        1,
+        1
+      ],
+      "quarter_turn": 0
+    },
+    {
+      "signed_input": -90,
+      "metrics": [
+        2160,
+        3840
+      ],
+      "c4_c5": [
+        1,
+        0
+      ],
+      "quarter_turn": 1
+    },
+    {
+      "signed_input": 270,
+      "metrics": [
+        3840,
+        2160
+      ],
+      "c4_c5": [
+        0,
+        0
+      ],
+      "quarter_turn": 0
+    },
+    {
+      "signed_input": -1,
+      "metrics": [
+        3840,
+        2160
+      ],
+      "c4_c5": [
+        0,
+        0
+      ],
+      "quarter_turn": 0
+    }
+  ],
+  "edits": [
+    {
+      "rva": "0x6b3b236",
+      "file_offset": "0x6b3a836",
+      "changed_indices": [
+        0
+      ]
+    },
+    {
+      "rva": "0x6b3b247",
+      "file_offset": "0x6b3a847",
+      "changed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        94
+      ]
+    }
+  ]
+}

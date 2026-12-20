@@ -1,0 +1,3310 @@
+[
+  {
+    "clip": "RAW12",
+    "source": 0,
+    "inspector": 0,
+    "expected_cw": 0,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:03"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9978,
+      "runner_up": 0.5061
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9019,
+      "runner_up": 0.5334
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9133,
+      "runner_up": 0.5275
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": 0.6484
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": 0.5989
+    },
+    "restep": {
+      "fresh": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9978,
+        "runner_up": 0.5061
+      },
+      "step1": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9967,
+        "runner_up": 0.5066
+      },
+      "step2": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9917,
+        "runner_up": 0.5071
+      },
+      "step3": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9859,
+        "runner_up": 0.5079
+      },
+      "back": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9917,
+        "runner_up": 0.5071
+      },
+      "refreshed": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9917,
+        "runner_up": 0.5071
+      }
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0001"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.998,
+        "runner_up": 0.5061,
+        "pixel_id": "ref0002"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9926,
+        "runner_up": 0.5069,
+        "pixel_id": "ref0003"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 90,
+    "inspector": 0,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:00"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9978,
+      "runner_up": 0.5061
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9974,
+      "runner_up": 0.5064
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9974,
+      "runner_up": 0.5064
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9028,
+      "runner_up": 0.5328
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9124,
+      "runner_up": 0.528
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9901,
+      "runner_up": 0.6498
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9452,
+      "runner_up": 0.6103
+    },
+    "restep": {
+      "fresh": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 90,
+        "correlation": 0.999,
+        "runner_up": 0.506
+      },
+      "step1": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9967,
+        "runner_up": 0.5066
+      },
+      "step2": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9917,
+        "runner_up": 0.5071
+      },
+      "step3": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 0,
+        "correlation": 0.9859,
+        "runner_up": 0.5079
+      },
+      "back": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 90,
+        "correlation": 0.992,
+        "runner_up": 0.5072
+      },
+      "refreshed": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 90,
+        "correlation": 0.992,
+        "runner_up": 0.5072
+      }
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0004"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.998,
+        "runner_up": 0.5061,
+        "pixel_id": "ref0005"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9926,
+        "runner_up": 0.5069,
+        "pixel_id": "ref0006"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 180,
+    "inspector": 0,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:00"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9977,
+      "runner_up": 0.5059
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9973,
+      "runner_up": 0.5064
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9973,
+      "runner_up": 0.5064
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9028,
+      "runner_up": 0.5328
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9118,
+      "runner_up": 0.5281
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9901,
+      "runner_up": 0.6498
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9452,
+      "runner_up": 0.6103
+    },
+    "restep": {
+      "fresh": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9977,
+        "runner_up": 0.5059
+      },
+      "step1": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9973,
+        "runner_up": 0.5064
+      },
+      "step2": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9924,
+        "runner_up": 0.5071
+      },
+      "step3": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9868,
+        "runner_up": 0.508
+      },
+      "back": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9924,
+        "runner_up": 0.5071
+      },
+      "refreshed": {
+        "box": [
+          0,
+          483,
+          795,
+          447
+        ],
+        "clockwise": 180,
+        "correlation": 0.9924,
+        "runner_up": 0.5071
+      }
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0001"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.998,
+        "runner_up": 0.5061,
+        "pixel_id": "ref0002"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9926,
+        "runner_up": 0.5069,
+        "pixel_id": "ref0003"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 270,
+    "inspector": 0,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:00"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9989,
+      "runner_up": 0.506
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9967,
+      "runner_up": 0.5066
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9978,
+      "runner_up": 0.5063
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9978,
+      "runner_up": 0.5063
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9019,
+      "runner_up": 0.5334
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9133,
+      "runner_up": 0.5275
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9901,
+      "runner_up": 0.6498
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9452,
+      "runner_up": 0.6103
+    },
+    "restep": {
+      "fresh": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9989,
+        "runner_up": 0.506
+      },
+      "step1": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9978,
+        "runner_up": 0.5063
+      },
+      "step2": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9927,
+        "runner_up": 0.5071
+      },
+      "step3": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9863,
+        "runner_up": 0.5082
+      },
+      "back": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9927,
+        "runner_up": 0.5071
+      },
+      "refreshed": {
+        "box": [
+          0,
+          0,
+          795,
+          1413
+        ],
+        "clockwise": 270,
+        "correlation": 0.9927,
+        "runner_up": 0.5071
+      }
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0004"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.998,
+        "runner_up": 0.5061,
+        "pixel_id": "ref0005"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9926,
+        "runner_up": 0.5069,
+        "pixel_id": "ref0006"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 0,
+    "inspector": 90,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:02"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9978,
+      "runner_up": 0.5059
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9972,
+      "runner_up": 0.5065
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9972,
+      "runner_up": 0.5065
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9972,
+      "runner_up": 0.5065
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.901,
+      "runner_up": 0.5327
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.914,
+      "runner_up": 0.5267
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9997,
+      "runner_up": 0.6485
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9784,
+      "runner_up": 0.6019
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 1.0,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0007"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.998,
+        "runner_up": 0.5061,
+        "pixel_id": "ref0008"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.9926,
+        "runner_up": 0.5069,
+        "pixel_id": "ref0009"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 0,
+    "inspector": 180,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:01"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9977,
+      "runner_up": 0.5059
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9973,
+      "runner_up": 0.5064
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9973,
+      "runner_up": 0.5064
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9973,
+      "runner_up": 0.5064
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9022,
+      "runner_up": 0.5332
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9129,
+      "runner_up": 0.5281
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9916,
+      "runner_up": 0.6496
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9604,
+      "runner_up": 0.6062
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9995,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0010"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9975,
+        "runner_up": 0.506,
+        "pixel_id": "ref0011"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9916,
+        "runner_up": 0.507,
+        "pixel_id": "ref0012"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 0,
+    "inspector": 270,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:02"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9978,
+      "runner_up": 0.5061
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9967,
+      "runner_up": 0.5065
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9967,
+      "runner_up": 0.5065
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9967,
+      "runner_up": 0.5065
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9027,
+      "runner_up": 0.5331
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9125,
+      "runner_up": 0.5283
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9904,
+      "runner_up": 0.6499
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9776,
+      "runner_up": 0.6022
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9995,
+        "runner_up": 0.5056,
+        "pixel_id": "ref0013"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9975,
+        "runner_up": 0.506,
+        "pixel_id": "ref0014"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9916,
+        "runner_up": 0.507,
+        "pixel_id": "ref0015"
+      }
+    ]
+  },
+  {
+    "clip": "RAW12",
+    "source": 0,
+    "inspector": -90,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:00:00",
+      "after_refresh": "01:00:00:01",
+      "stopped": "01:00:08:02"
+    },
+    "zoom": 1.7777777777777777,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.999,
+      "runner_up": 0.506
+    },
+    "step": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9974,
+      "runner_up": 0.5064
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9974,
+      "runner_up": 0.5064
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9974,
+      "runner_up": 0.5064
+    },
+    "play": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9014,
+      "runner_up": 0.5336
+    },
+    "play2": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9123,
+      "runner_up": 0.5268
+    },
+    "seek": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9904,
+      "runner_up": 0.6497
+    },
+    "stopped": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9771,
+      "runner_up": 0.6005
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9992,
+        "runner_up": 0.5055,
+        "pixel_id": "ref0016"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.997,
+        "runner_up": 0.506,
+        "pixel_id": "ref0017"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9916,
+        "runner_up": 0.5072,
+        "pixel_id": "ref0018"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 0,
+    "inspector": 0,
+    "expected_cw": 0,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:09"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9994,
+      "runner_up": -0.0033
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9994,
+      "runner_up": -0.0033
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9994,
+      "runner_up": -0.0033
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9557,
+      "runner_up": 0.0052
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.894,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": -0.0281
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": -0.0298
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0019"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9999,
+        "runner_up": -0.0034,
+        "pixel_id": "ref0020"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9996,
+        "runner_up": -0.003,
+        "pixel_id": "ref0021"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 90,
+    "inspector": 0,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:10"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9993,
+      "runner_up": -0.0033
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9993,
+      "runner_up": -0.0033
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9993,
+      "runner_up": -0.0033
+    },
+    "play": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9502,
+      "runner_up": 0.0058
+    },
+    "play2": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.8942,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9992,
+      "runner_up": -0.0275
+    },
+    "stopped": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9996,
+      "runner_up": -0.0294
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9997,
+        "runner_up": -0.0038,
+        "pixel_id": "ref0022"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9996,
+        "runner_up": -0.0035,
+        "pixel_id": "ref0023"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9993,
+        "runner_up": -0.0031,
+        "pixel_id": "ref0024"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 180,
+    "inspector": 0,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:11"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9474,
+      "runner_up": 0.0061
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.8943,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9993,
+      "runner_up": -0.0273
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9993,
+      "runner_up": -0.0289
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 1.0,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0025"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9999,
+        "runner_up": -0.0034,
+        "pixel_id": "ref0026"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9996,
+        "runner_up": -0.003,
+        "pixel_id": "ref0027"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 270,
+    "inspector": 0,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:13"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9992,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9991,
+      "runner_up": -0.0034
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9991,
+      "runner_up": -0.0034
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9991,
+      "runner_up": -0.0034
+    },
+    "play": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.95,
+      "runner_up": 0.0058
+    },
+    "play2": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.894,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9996,
+      "runner_up": -0.028
+    },
+    "stopped": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.998,
+      "runner_up": -0.0277
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9997,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0028"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0029"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9993,
+        "runner_up": -0.0029,
+        "pixel_id": "ref0030"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 0,
+    "inspector": 90,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:13"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9996,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0033
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0033
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0033
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9473,
+      "runner_up": 0.0062
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.8942,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0273
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9983,
+      "runner_up": -0.0277
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 1.0,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0031"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.9999,
+        "runner_up": -0.0034,
+        "pixel_id": "ref0032"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.9996,
+        "runner_up": -0.003,
+        "pixel_id": "ref0033"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 0,
+    "inspector": 180,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:12"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0034
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9474,
+      "runner_up": 0.0061
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.8943,
+      "runner_up": 0.0103
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9988,
+      "runner_up": -0.0269
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9988,
+      "runner_up": -0.0283
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 1.0,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0034"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9999,
+        "runner_up": -0.0034,
+        "pixel_id": "ref0035"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9996,
+        "runner_up": -0.003,
+        "pixel_id": "ref0036"
+      }
+    ]
+  },
+  {
+    "clip": "RGB12",
+    "source": 0,
+    "inspector": 270,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:26:06",
+      "after_refresh": "01:00:26:07",
+      "stopped": "01:00:29:10"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9996,
+      "runner_up": -0.0037
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0034
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0034
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0034
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9695,
+      "runner_up": 0.0032
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9171,
+      "runner_up": 0.0084
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0273
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9998,
+      "runner_up": -0.0293
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 1.0,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0037"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9999,
+        "runner_up": -0.0034,
+        "pixel_id": "ref0038"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9996,
+        "runner_up": -0.003,
+        "pixel_id": "ref0039"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 0,
+    "inspector": 0,
+    "expected_cw": 0,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:18"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9996,
+      "runner_up": -0.0041
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.9614,
+      "runner_up": 0.0053
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 0.907,
+      "runner_up": 0.0113
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": -0.0296
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 0,
+      "correlation": 1.0,
+      "runner_up": -0.0304
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 1.0,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0040"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9999,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0041"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 0,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0042"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 90,
+    "inspector": 0,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:17"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0041
+    },
+    "step": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9589,
+      "runner_up": 0.0057
+    },
+    "play2": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9043,
+      "runner_up": 0.0116
+    },
+    "seek": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.029
+    },
+    "stopped": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0299
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9999,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0043"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9998,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0044"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 90,
+        "correlation": 0.9994,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0045"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 180,
+    "inspector": 0,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:17"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9995,
+      "runner_up": -0.0042
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9615,
+      "runner_up": 0.0053
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9126,
+      "runner_up": 0.0107
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9997,
+      "runner_up": -0.0295
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9997,
+      "runner_up": -0.0298
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 1.0,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0046"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9999,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0047"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0048"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 270,
+    "inspector": 0,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:16"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9993,
+      "runner_up": -0.0041
+    },
+    "step": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9992,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9992,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9992,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9612,
+      "runner_up": 0.0053
+    },
+    "play2": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9094,
+      "runner_up": 0.0111
+    },
+    "seek": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9994,
+      "runner_up": -0.029
+    },
+    "stopped": {
+      "box": [
+        0,
+        0,
+        795,
+        1413
+      ],
+      "clockwise": 270,
+      "correlation": 0.9992,
+      "runner_up": -0.0294
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9997,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0049"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9996,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0050"
+      },
+      {
+        "box": [
+          0,
+          0,
+          2160,
+          3840
+        ],
+        "clockwise": 270,
+        "correlation": 0.9993,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0051"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 0,
+    "inspector": 90,
+    "expected_cw": 270,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:17"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9996,
+      "runner_up": -0.0041
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9615,
+      "runner_up": 0.0054
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9125,
+      "runner_up": 0.0108
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9999,
+      "runner_up": -0.0295
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 270,
+      "correlation": 0.9998,
+      "runner_up": -0.0298
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 1.0,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0052"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.9999,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0053"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 270,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0054"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 0,
+    "inspector": 180,
+    "expected_cw": 180,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:17"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9995,
+      "runner_up": -0.0042
+    },
+    "step": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9994,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.959,
+      "runner_up": 0.0057
+    },
+    "play2": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9097,
+      "runner_up": 0.011
+    },
+    "seek": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9997,
+      "runner_up": -0.0295
+    },
+    "stopped": {
+      "box": [
+        0,
+        483,
+        795,
+        447
+      ],
+      "clockwise": 180,
+      "correlation": 0.9997,
+      "runner_up": -0.0298
+    },
+    "render": [
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 1.0,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0055"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9999,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0056"
+      },
+      {
+        "box": [
+          0,
+          1312,
+          2160,
+          1216
+        ],
+        "clockwise": 180,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0057"
+      }
+    ]
+  },
+  {
+    "clip": "YUV10",
+    "source": 0,
+    "inspector": 270,
+    "expected_cw": 90,
+    "timecodes": {
+      "initial": "01:00:31:06",
+      "after_refresh": "01:00:31:07",
+      "stopped": "01:00:34:17"
+    },
+    "zoom": 1,
+    "pause": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9996,
+      "runner_up": -0.0041
+    },
+    "step": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "bypass": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "refresh": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9995,
+      "runner_up": -0.0037
+    },
+    "play": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.959,
+      "runner_up": 0.0057
+    },
+    "play2": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9072,
+      "runner_up": 0.0112
+    },
+    "seek": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9999,
+      "runner_up": -0.0296
+    },
+    "stopped": {
+      "box": [
+        174,
+        309,
+        447,
+        795
+      ],
+      "clockwise": 90,
+      "correlation": 0.9998,
+      "runner_up": -0.0298
+    },
+    "render": [
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 1.0,
+        "runner_up": -0.0041,
+        "pixel_id": "ref0058"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9999,
+        "runner_up": -0.0037,
+        "pixel_id": "ref0059"
+      },
+      {
+        "box": [
+          472,
+          840,
+          1216,
+          2160
+        ],
+        "clockwise": 90,
+        "correlation": 0.9996,
+        "runner_up": -0.0033,
+        "pixel_id": "ref0060"
+      }
+    ]
+  }
+]

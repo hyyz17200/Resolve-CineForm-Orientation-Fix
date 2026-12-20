@@ -1,0 +1,88 @@
+﻿variant,clip_type,source_orientation_deg,inspector_rotation_deg,pause,step,grading_refresh,continuous_playback,seek,render,geometry_notes,evidence_status,environment_or_log
+original,RAW12,0,0,,,,NORMAL_REPORTED,,,source orientation zero avoids issue,USER_REPORTED_PARTIAL,
+original,RAW12,90,0,,,,FAIL_REPORTED,,,nonzero source orientation: direction/geometry incorrect,USER_REPORTED_PARTIAL,
+original,RAW12,180,0,,,,FAIL_REPORTED,,,nonzero source orientation: direction/geometry incorrect,USER_REPORTED_PARTIAL,
+original,RAW12,270,0,,,,FAIL_REPORTED,,,nonzero source orientation: direction/geometry incorrect,USER_REPORTED_PARTIAL,
+original,RGB12,nonzero_angle_not_logged,0,,,,NORMAL_REPORTED,,,,USER_REPORTED_PARTIAL,
+original,YUV10,nonzero_angle_not_logged,0,,,,NORMAL_REPORTED,,,,USER_REPORTED_PARTIAL,
+original,RAW12,0,nonzero_angle_not_logged,,,,NORMAL_REPORTED,,,,USER_REPORTED_PARTIAL,
+original,RAW12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/0
+original,RAW12,90,0,FAIL,MIXED,PASS,FAIL,FAIL,FAIL,TIFF 2160x1216 / play/seek/stop/render 0 CW / first Right 0 CW,VERIFIED_RUNTIME_GEOMETRY,p0.json#/1
+original,RAW12,180,0,PASS,MIXED,PASS,FAIL,FAIL,FAIL,TIFF 2160x1216 / play/seek/stop/render 0 CW / first Right 0 CW,VERIFIED_RUNTIME_GEOMETRY,p0.json#/2
+original,RAW12,270,0,PASS,MIXED,PASS,FAIL,FAIL,FAIL,TIFF 2160x1216 / play/seek/stop/render 0 CW / first Right 0 CW,VERIFIED_RUNTIME_GEOMETRY,p0.json#/3
+original,RAW12,0,90,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/4
+original,RAW12,0,180,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/5
+original,RAW12,0,270,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/6
+original,RAW12,0,-90,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x3840 / linked zoom 16/9,VERIFIED_RUNTIME_GEOMETRY,p0.json#/7
+original,RGB12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/8
+original,RGB12,90,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x3840,VERIFIED_RUNTIME_GEOMETRY,p0.json#/9
+original,RGB12,180,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/10
+original,RGB12,270,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x3840,VERIFIED_RUNTIME_GEOMETRY,p0.json#/11
+original,RGB12,0,90,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/12
+original,RGB12,0,180,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/13
+original,RGB12,0,270,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/14
+original,YUV10,0,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/15
+original,YUV10,90,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x3840,VERIFIED_RUNTIME_GEOMETRY,p0.json#/16
+original,YUV10,180,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/17
+original,YUV10,270,0,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x3840,VERIFIED_RUNTIME_GEOMETRY,p0.json#/18
+original,YUV10,0,90,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/19
+original,YUV10,0,180,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,p0.json#/20
+original,YUV10,0,270,PASS,PASS,PASS,PASS,PASS,PASS,TIFF 1216x2160 / zoom 1 centered inset,VERIFIED_RUNTIME_GEOMETRY,p0.json#/21
+original,RAW12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,7 play captures / stopped seeks only / TIFF 2160x1216,VERIFIED_RUNTIME_GEOMETRY,repeat.json#/cases/s0
+original,RAW12,180,0,PASS,MIXED,PASS,FAIL,MIXED,FAIL,7 play captures and stop at 0 CW / stopped seeks only / 3 TIFFs equal source 0,VERIFIED_RUNTIME_GEOMETRY,repeat.json#/cases/s180
+original,RAW12,180,0,PASS,PASS,PASS,FAIL,,,Two Right x3 Left x3 passes / 8 playing captures at 0 CW / stop refresh restored 180,VERIFIED_RUNTIME_GEOMETRY,repeat.json#/cases/repeat180
+original,RAW12,0,0,PASS,PASS,PASS,PASS,,,Two Right x3 Left x3 passes / 8 playing captures at 0 CW,VERIFIED_RUNTIME_GEOMETRY,repeat.json#/cases/repeat0
+original,RAW12,0,0,,,,,PASS,,Seven stopped seeks only / restored source 0,VERIFIED_RUNTIME_GEOMETRY,repeat.json#/cases/matched0
+original,RAW12,180,0,FAIL,,PASS,FAIL,FAIL,,Stopped jump to frame 4 / three play captures at 0 / stop at 02:28 restored by refresh,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/viewer/play180
+original,RAW12,180,0,PASS,,PASS,FAIL,PASS,,Stopped jump to frame 5 / three play captures at 0 / stop at 03:00 restored by refresh,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/viewer/full180
+original,RAW12,0,0,PASS,,PASS,PASS,PASS,,Stopped jump to frame 5 / three play captures at 0 / stop at 02:28,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/viewer/full0
+original,RAW12,180,0,,,,,,FAIL,Frames 0-2 / 3 of 3 TIFFs match 0 CW,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/export
+original,RAW12,180,0,,,,,,FAIL,Frames 157-168 / 12 of 12 TIFFs match 0 CW,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/run
+original,RAW12,0,0,,,,,,PASS,Frames 0-2 / source-zero TIFF references,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/export
+original,RAW12,0,0,,,,,,PASS,Frames 157-168 / source-zero TIFF references,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/run
+original,RAW12,0,0,,,,,,PASS,Frames 256-279 / source-zero TIFF references,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/job
+original,RAW12,180,0,,,,,,FAIL,Frames 256-279 / 24 of 24 TIFFs match 0 CW,VERIFIED_RUNTIME_GEOMETRY,handoff.json#/exports/job
+original,RAW12,90,0,PASS,,PASS,FAIL,PASS,,Stopped jump to 5 / three playing captures and stop at 0 CW / refresh restored 90 CW at 02:29,VERIFIED_RUNTIME_GEOMETRY,quarters.json#/viewer/90
+original,RAW12,270,0,PASS,,PASS,FAIL,PASS,,Stopped jump to 5 / three playing captures and stop at 0 CW / refresh restored 270 CW at 03:01,VERIFIED_RUNTIME_GEOMETRY,quarters.json#/viewer/270
+original,RAW12,90,0,,,,,,FAIL,Frames 256-279 / 24 TIFFs at 0 CW / identical to 270 / two edge rows differ from 0,VERIFIED_RUNTIME_GEOMETRY,quarters.json#/exports
+original,RAW12,270,0,,,,,,FAIL,Frames 256-279 / 24 TIFFs at 0 CW / identical to 90 / two edge rows differ from 0,VERIFIED_RUNTIME_GEOMETRY,quarters.json#/exports
+R2-candidate,RAW12,0,0,PASS,,PASS,PASS,PASS,,Stopped jump to 5 / 5 Play captures correct / stop and refresh pixels identical,VERIFIED_RUNTIME_GEOMETRY,r3.json#/viewer/0
+R2-candidate,RAW12,0,0,,,,,,PASS,Frames 256-279 / 24 TIFFs at 0 CW / active 2160x1216,VERIFIED_RUNTIME_GEOMETRY,r3.json#/renders/0
+R2-candidate,RAW12,180,0,PASS,,PASS,PASS,PASS,,Stopped jump to 5 / 5 Play captures correct / stop and refresh pixels identical,VERIFIED_RUNTIME_GEOMETRY,r3.json#/viewer/180
+R2-candidate,RAW12,180,0,,,,,,PASS,Frames 256-279 / 24 TIFFs at 180 CW / active 2160x1216,VERIFIED_RUNTIME_GEOMETRY,r3.json#/renders/180
+R2-candidate,RAW12,90,0,PASS,,PASS,PASS,PASS,,Stopped jump to 5 / 5 Play captures correct / stop and refresh pixels identical,VERIFIED_RUNTIME_GEOMETRY,r3.json#/viewer/90
+R2-candidate,RAW12,90,0,,,,,,PASS,Frames 256-279 / 24 TIFFs at 90 CW / active 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r3.json#/renders/90
+R2-candidate,RAW12,270,0,PASS,,PASS,PASS,PASS,,Stopped jump to 5 / 5 Play captures correct / stop and refresh pixels identical,VERIFIED_RUNTIME_GEOMETRY,r3.json#/viewer/270
+R2-candidate,RAW12,270,0,,,,,,PASS,Frames 256-279 / 24 TIFFs at 270 CW / active 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r3.json#/renders/270
+R2-candidate,RAW12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/0
+R2-candidate,RAW12,90,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views incl running seek / 3 TIFFs 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/1
+R2-candidate,RAW12,180,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views incl running seek / 3 TIFFs 2160x1216,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/2
+R2-candidate,RAW12,270,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views incl running seek / 3 TIFFs 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/3
+R2-candidate,RAW12,0,90,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/4
+R2-candidate,RAW12,0,180,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/5
+R2-candidate,RAW12,0,270,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/6
+R2-candidate,RAW12,0,-90,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x3840 / linked zoom 16/9 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/7
+R2-candidate,RGB12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/8
+R2-candidate,RGB12,90,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x3840 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/9
+R2-candidate,RGB12,180,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/10
+R2-candidate,RGB12,270,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x3840 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/11
+R2-candidate,RGB12,0,90,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/12
+R2-candidate,RGB12,0,180,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/13
+R2-candidate,RGB12,0,270,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/14
+R2-candidate,YUV10,0,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/15
+R2-candidate,YUV10,90,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x3840 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/16
+R2-candidate,YUV10,180,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/17
+R2-candidate,YUV10,270,0,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x3840 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/18
+R2-candidate,YUV10,0,90,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/19
+R2-candidate,YUV10,0,180,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 2160x1216 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/20
+R2-candidate,YUV10,0,270,PASS,PASS,PASS,PASS,PASS,PASS,8 views incl running seek / 3 TIFFs 1216x2160 / P0 pixels identical,VERIFIED_RUNTIME_GEOMETRY,r4.json#/cases/21
+R2-candidate,RAW12,90,0,,,,PASS,,PASS,33 active captures over 24 s / all 786 TIFFs 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r4.json#/sustained
+original,RAW12,180,0,PASS,MIXED,PASS,FAIL,FAIL,FAIL,R4 rollback / playback seek stop and 3 TIFFs at 0 CW / P0 defect reproduced,VERIFIED_RUNTIME_GEOMETRY,r4.json#/rollback
+R2-installed,RAW12,0,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views / 3 TIFFs identical to R4,VERIFIED_RUNTIME_GEOMETRY,r6.json#/cases/0
+R2-installed,RAW12,90,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views / 3 TIFFs identical to R4,VERIFIED_RUNTIME_GEOMETRY,r6.json#/cases/1
+R2-installed,RAW12,180,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views / 3 TIFFs identical to R4,VERIFIED_RUNTIME_GEOMETRY,r6.json#/cases/2
+R2-installed,RAW12,270,0,PASS,PASS,PASS,PASS,PASS,PASS,16 views / 3 TIFFs identical to R4,VERIFIED_RUNTIME_GEOMETRY,r6.json#/cases/3
+R2-installed,RAW12,90,0,PASS,,,PASS,,,Reopen / Smart cache / 786 output cache files / 2 play runs,VERIFIED_RUNTIME_GEOMETRY,r6.json#/playback
+R2-installed,RAW12,90,0,,,,,,PASS,60 H.264 frames at 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r6.json#/main90
+R2-installed,RAW12-second,90,0,PASS,,,PASS,,,Second source / 4 active captures and stop,VERIFIED_RUNTIME_GEOMETRY,r6.json#/second_viewer
+R2-installed,RAW12-second,90,0,,,,,,PASS,60 H.264 frames at 2160x3840,VERIFIED_RUNTIME_GEOMETRY,r6.json#/second90

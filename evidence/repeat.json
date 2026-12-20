@@ -1,0 +1,1989 @@
+{
+  "viewer_wh": [
+    795,
+    1413
+  ],
+  "tiff_wh": [
+    2160,
+    3840
+  ],
+  "p0_drift": [
+    {
+      "index": 13,
+      "frame": 108788,
+      "xy": [
+        35,
+        1007
+      ],
+      "channel": "blue",
+      "observed": 16384,
+      "zero_in_copy_matches_saved": true,
+      "replay": {
+        "box": [
+          0,
+          1007,
+          2160,
+          1521
+        ],
+        "clockwise": 180,
+        "correlation": 0.634,
+        "runner_up": 0.1009,
+        "pixel_id": "ref0061"
+      }
+    }
+  ],
+  "p0_raw_0_vs_90": [
+    {
+      "frame": 108000,
+      "different_pixels": 4320,
+      "different_rows": [
+        1312,
+        2527
+      ],
+      "edge_max_abs_90_minus_twice_0": 1
+    },
+    {
+      "frame": 108001,
+      "different_pixels": 4320,
+      "different_rows": [
+        1312,
+        2527
+      ],
+      "edge_max_abs_90_minus_twice_0": 1
+    },
+    {
+      "frame": 108002,
+      "different_pixels": 4320,
+      "different_rows": [
+        1312,
+        2527
+      ],
+      "edge_max_abs_90_minus_twice_0": 1
+    }
+  ],
+  "cases": {
+    "s0": {
+      "expected_cw": 0,
+      "inspector": 0,
+      "viewer": {
+        "pause": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "step": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "step-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "step-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "play0": {
+          "tc": "01:00:00:06",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0064",
+          "correlation": 0.9686,
+          "margin": 0.4573
+        },
+        "play1": {
+          "tc": "01:00:00:09",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0065",
+          "correlation": 0.9501,
+          "margin": 0.4334
+        },
+        "play2": {
+          "tc": "01:00:00:11",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0066",
+          "correlation": 0.9431,
+          "margin": 0.4233
+        },
+        "play3": {
+          "tc": "01:00:00:14",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0067",
+          "correlation": 0.9318,
+          "margin": 0.4085
+        },
+        "play4": {
+          "tc": "01:00:00:18",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0068",
+          "correlation": 0.9163,
+          "margin": 0.3866
+        },
+        "play5": {
+          "tc": "01:00:00:25",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0069",
+          "correlation": 0.901,
+          "margin": 0.3686
+        },
+        "play6": {
+          "tc": "01:00:01:08",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0070",
+          "correlation": 0.9133,
+          "margin": 0.3858
+        },
+        "play-stop": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0071",
+          "correlation": 0.9186,
+          "margin": 0.3917
+        },
+        "play-stop-bypass": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0071",
+          "correlation": 0.9186,
+          "margin": 0.3917
+        },
+        "play-stop-refresh": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0071",
+          "correlation": 0.9186,
+          "margin": 0.3917
+        },
+        "jump1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "return0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "zero-bypass": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "zero-refresh": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0073",
+          "correlation": 0.9859,
+          "margin": 0.4779
+        },
+        "back2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "back2-bypass": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "back2-refresh": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "jump75": {
+          "tc": "01:00:02:15",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0074",
+          "correlation": 0.9014,
+          "margin": 0.3733
+        },
+        "jump1again": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "end-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "end-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        }
+      },
+      "tiff": [
+        {
+          "frame": 108000,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0001",
+          "correlation": 1.0,
+          "margin": 0.4944
+        },
+        {
+          "frame": 108001,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0002",
+          "correlation": 0.998,
+          "margin": 0.492
+        },
+        {
+          "frame": 108002,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0003",
+          "correlation": 0.9926,
+          "margin": 0.4857
+        }
+      ]
+    },
+    "s180": {
+      "expected_cw": 180,
+      "inspector": 0,
+      "viewer": {
+        "pause": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "step": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "step-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "step-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "play0": {
+          "tc": "01:00:00:07",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0077",
+          "correlation": 0.963,
+          "margin": 0.4497
+        },
+        "play1": {
+          "tc": "01:00:00:09",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0065",
+          "correlation": 0.9501,
+          "margin": 0.4334
+        },
+        "play2": {
+          "tc": "01:00:00:12",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0078",
+          "correlation": 0.9389,
+          "margin": 0.4183
+        },
+        "play3": {
+          "tc": "01:00:00:15",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0079",
+          "correlation": 0.9294,
+          "margin": 0.406
+        },
+        "play4": {
+          "tc": "01:00:00:19",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0080",
+          "correlation": 0.9118,
+          "margin": 0.3821
+        },
+        "play5": {
+          "tc": "01:00:00:26",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0081",
+          "correlation": 0.9009,
+          "margin": 0.3691
+        },
+        "play6": {
+          "tc": "01:00:01:08",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0070",
+          "correlation": 0.9133,
+          "margin": 0.3858
+        },
+        "play-stop": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0071",
+          "correlation": 0.9186,
+          "margin": 0.3917
+        },
+        "play-stop-bypass": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0082",
+          "correlation": 0.9195,
+          "margin": 0.3926
+        },
+        "play-stop-refresh": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0082",
+          "correlation": 0.9195,
+          "margin": 0.3926
+        },
+        "jump1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "return0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "zero-bypass": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "zero-refresh": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0073",
+          "correlation": 0.9859,
+          "margin": 0.4779
+        },
+        "back2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "back2-bypass": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "back2-refresh": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "jump75": {
+          "tc": "01:00:02:15",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0074",
+          "correlation": 0.9014,
+          "margin": 0.3733
+        },
+        "jump1again": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "end-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "end-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        }
+      },
+      "tiff": [
+        {
+          "frame": 108000,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0001",
+          "correlation": 1.0,
+          "margin": 0.4944
+        },
+        {
+          "frame": 108001,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0002",
+          "correlation": 0.998,
+          "margin": 0.492
+        },
+        {
+          "frame": 108002,
+          "cw": 0,
+          "box": [
+            0,
+            1312,
+            2160,
+            1216
+          ],
+          "id": "ref0003",
+          "correlation": 0.9926,
+          "margin": 0.4857
+        }
+      ]
+    },
+    "repeat180": {
+      "expected_cw": 180,
+      "inspector": 0,
+      "viewer": {
+        "pause": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "zero-bypass": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "zero-refresh": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "pass1-right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "pass1-right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "pass1-right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0084",
+          "correlation": 0.9868,
+          "margin": 0.4788
+        },
+        "pass1-left2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "pass1-left1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "pass1-left0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "pass2-right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "pass2-right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "pass2-right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0084",
+          "correlation": 0.9868,
+          "margin": 0.4788
+        },
+        "pass2-left2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0083",
+          "correlation": 0.9924,
+          "margin": 0.4853
+        },
+        "pass2-left1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "pass2-left0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0075",
+          "correlation": 0.9977,
+          "margin": 0.4918
+        },
+        "step": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "step-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "step-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "early00": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0076",
+          "correlation": 0.9973,
+          "margin": 0.4909
+        },
+        "early01": {
+          "tc": "01:00:00:04",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0085",
+          "correlation": 0.979,
+          "margin": 0.4691
+        },
+        "early02": {
+          "tc": "01:00:00:06",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0064",
+          "correlation": 0.9686,
+          "margin": 0.4573
+        },
+        "early03": {
+          "tc": "01:00:00:09",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0065",
+          "correlation": 0.9501,
+          "margin": 0.4334
+        },
+        "early04": {
+          "tc": "01:00:00:12",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0078",
+          "correlation": 0.9389,
+          "margin": 0.4183
+        },
+        "early05": {
+          "tc": "01:00:00:14",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0067",
+          "correlation": 0.9318,
+          "margin": 0.4085
+        },
+        "early06": {
+          "tc": "01:00:00:17",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0086",
+          "correlation": 0.9215,
+          "margin": 0.3934
+        },
+        "early07": {
+          "tc": "01:00:00:19",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0080",
+          "correlation": 0.9118,
+          "margin": 0.3821
+        },
+        "early08": {
+          "tc": "01:00:00:22",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0087",
+          "correlation": 0.9028,
+          "margin": 0.3701
+        },
+        "stop": {
+          "tc": "01:00:01:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0088",
+          "correlation": 0.9062,
+          "margin": 0.3775
+        },
+        "stop-bypass": {
+          "tc": "01:00:01:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0089",
+          "correlation": 0.9067,
+          "margin": 0.378
+        },
+        "stop-refresh": {
+          "tc": "01:00:01:01",
+          "playing": false,
+          "cw": 180,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0089",
+          "correlation": 0.9067,
+          "margin": 0.378
+        }
+      }
+    },
+    "repeat0": {
+      "expected_cw": 0,
+      "inspector": 0,
+      "viewer": {
+        "pause": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "zero-bypass": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "zero-refresh": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "pass1-right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "pass1-right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "pass1-right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0073",
+          "correlation": 0.9859,
+          "margin": 0.4779
+        },
+        "pass1-left2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "pass1-left1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "pass1-left0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "pass2-right1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "pass2-right2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "pass2-right3": {
+          "tc": "01:00:00:03",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0073",
+          "correlation": 0.9859,
+          "margin": 0.4779
+        },
+        "pass2-left2": {
+          "tc": "01:00:00:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0072",
+          "correlation": 0.9917,
+          "margin": 0.4847
+        },
+        "pass2-left1": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "pass2-left0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        },
+        "step": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "step-bypass": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "step-refresh": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "early00": {
+          "tc": "01:00:00:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0063",
+          "correlation": 0.9967,
+          "margin": 0.4901
+        },
+        "early01": {
+          "tc": "01:00:00:04",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0085",
+          "correlation": 0.979,
+          "margin": 0.4691
+        },
+        "early02": {
+          "tc": "01:00:00:08",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0090",
+          "correlation": 0.9561,
+          "margin": 0.4402
+        },
+        "early03": {
+          "tc": "01:00:00:10",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0091",
+          "correlation": 0.9469,
+          "margin": 0.4282
+        },
+        "early04": {
+          "tc": "01:00:00:13",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0092",
+          "correlation": 0.9345,
+          "margin": 0.4114
+        },
+        "early05": {
+          "tc": "01:00:00:15",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0079",
+          "correlation": 0.9294,
+          "margin": 0.406
+        },
+        "early06": {
+          "tc": "01:00:00:18",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0068",
+          "correlation": 0.9163,
+          "margin": 0.3866
+        },
+        "early07": {
+          "tc": "01:00:00:20",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0093",
+          "correlation": 0.9089,
+          "margin": 0.378
+        },
+        "early08": {
+          "tc": "01:00:00:23",
+          "playing": true,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0094",
+          "correlation": 0.9019,
+          "margin": 0.3686
+        },
+        "stop": {
+          "tc": "01:00:01:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0095",
+          "correlation": 0.9066,
+          "margin": 0.3782
+        },
+        "stop-bypass": {
+          "tc": "01:00:01:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0095",
+          "correlation": 0.9066,
+          "margin": 0.3782
+        },
+        "stop-refresh": {
+          "tc": "01:00:01:02",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0095",
+          "correlation": 0.9066,
+          "margin": 0.3782
+        }
+      }
+    },
+    "matched0": {
+      "expected_cw": 0,
+      "inspector": 0,
+      "viewer": {
+        "frame4": {
+          "tc": "01:00:00:04",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0096",
+          "correlation": 0.9789,
+          "margin": 0.4692
+        },
+        "frame7": {
+          "tc": "01:00:00:07",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0097",
+          "correlation": 0.9629,
+          "margin": 0.4497
+        },
+        "frame9": {
+          "tc": "01:00:00:09",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0098",
+          "correlation": 0.95,
+          "margin": 0.4334
+        },
+        "frame38": {
+          "tc": "01:00:01:08",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0099",
+          "correlation": 0.9132,
+          "margin": 0.3858
+        },
+        "frame31": {
+          "tc": "01:00:01:01",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0088",
+          "correlation": 0.9062,
+          "margin": 0.3775
+        },
+        "frame46": {
+          "tc": "01:00:01:16",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0071",
+          "correlation": 0.9186,
+          "margin": 0.3917
+        },
+        "frame0": {
+          "tc": "01:00:00:00",
+          "playing": false,
+          "cw": 0,
+          "box": [
+            0,
+            483,
+            795,
+            447
+          ],
+          "id": "ref0062",
+          "correlation": 0.9978,
+          "margin": 0.4917
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "viewer": {
+      "repeat180/early01 vs repeat0/early01": {
+        "tc": "01:00:00:04",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/play1 vs s0/play1": {
+        "tc": "01:00:00:09",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/play6 vs s0/play6": {
+        "tc": "01:00:01:08",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/play-stop vs s0/play-stop": {
+        "tc": "01:00:01:16",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "repeat180/stop vs matched0/frame31": {
+        "tc": "01:00:01:01",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/jump1 vs s0/jump1": {
+        "tc": "01:00:00:01",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/right2 vs s0/right2": {
+        "tc": "01:00:00:02",
+        "cw": [
+          0,
+          0
+        ],
+        "equal": true
+      },
+      "s180/back2 vs s180/right2": {
+        "tc": "01:00:00:02",
+        "cw": [
+          180,
+          0
+        ],
+        "equal": false
+      },
+      "s180/play-stop-refresh vs s180/play-stop": {
+        "tc": "01:00:01:16",
+        "cw": [
+          180,
+          0
+        ],
+        "equal": false
+      },
+      "s180/jump1again vs s180/jump1": {
+        "tc": "01:00:00:01",
+        "cw": [
+          180,
+          0
+        ],
+        "equal": false
+      }
+    },
+    "tiff_equal": [
+      true,
+      true,
+      true
+    ]
+  }
+}
